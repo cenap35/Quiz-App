@@ -1,0 +1,23 @@
+.app-container{
+    max-width: 600px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 20px 10px 10px rgba(0, 0, 0, 0.1);
+
+
+}
+
+.option-list{
+    margin-top: 25px;
+}
+
+.option{
+    margin-top:10px;
+    background-color: #e0e0e0;
+    padding: 10px;
+    border-bottom: 4px solid #ccc;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
