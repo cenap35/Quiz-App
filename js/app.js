@@ -47,9 +47,7 @@ function onNextClick() {
   showNextQuestion();
 }
 
-// =====================
 // SORU GETİR + UI ÇİZ
-// =====================
 function showNextQuestion() {
   // soru bitti mi?
   if (quiz.soruIndex >= quiz.sorular.length) {
@@ -82,9 +80,8 @@ function bindOptionClicks() {
   });
 }
 
-// =====================
+
 // SEÇENEK SEÇİMİ (SADECE SEÇ - KONTROL YAPMA)
-// =====================
 function optionSelected(event) {
   if (secimYapildi) return;
 
@@ -100,9 +97,8 @@ function optionSelected(event) {
   secilenSecenekIndex = Number(optionEl.dataset.index);
 }
 
-// =====================
+
 // CEVAP KONTROL (İLERİ'YE BASINCA ÇALIŞIR)
-// =====================
 function cevapKontrolEt() {
   // seçim yoksa hiçbir şey yapma
   if (secilenSecenekIndex === null || secimYapildi) return;
@@ -140,9 +136,8 @@ function scoreCalculator() {
   return (dogruSayisi * 100) / quiz.sorular.length;
 }
 
-// =====================
-// SÜRE SAYACI (SENİN KODUN - aynen)
-// =====================
+
+// SÜRE SAYACI 
 function sureBaslat() {
   kalanSure = TOPLAM_SURE;
   sureGuncelle();
@@ -190,9 +185,8 @@ function sureFormatla(saniye) {
   return `${String(dakika).padStart(2, "0")}:${String(saniyeKalan).padStart(2, "0")}`;
 }
 
-// =====================
-// BİTİR (SENİN KODUN - aynen)
-// =====================
+
+// BİTİR
 function sinaviBitir(ekMesaj = "") {
   sureDurdur();
 
@@ -212,3 +206,4 @@ function sinaviBitir(ekMesaj = "") {
 
   document.querySelector(".btnSoruGetir").disabled = true;
 }
+
