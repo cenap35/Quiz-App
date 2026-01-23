@@ -1,5 +1,6 @@
 function UI() {
   this.body = document.querySelector(".card-body"); // Soru ve cevapların basılacağı alan
+
 }
 
 UI.prototype.soruGoster = function(soru) {
